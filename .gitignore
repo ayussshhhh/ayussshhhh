@@ -1,5 +1,7 @@
 linkedin.pdf
 *.pdf
 .DS_Store
-DEVELOPMENT.md
+development.md
+build.md
+profile.md
 CLAUDE.md

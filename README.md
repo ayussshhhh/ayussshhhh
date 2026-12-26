@@ -4,7 +4,7 @@
 
 Generalist operator in the Founder's Office at **[National Finance Olympiad](https://www.nationalfinanceolympiad.com)** ([YC W22](https://www.ycombinator.com/companies/national-finance-olympiad)) and Streak in Bengaluru. I work across tech, finance, product, growth, lifecycle marketing, B2B partnerships, and AI-led operations—and when a workflow breaks or feels repetitive, I prototype the tool myself.
 
-**[Live Portfolio](https://ayussshhhh.github.io/ayussshhhh/)** · **[LinkedIn](https://www.linkedin.com/in/theayushsinghania/)** · **[X](https://x.com/ayush___s)** · **[Email](mailto:ayushsinghania08@gmail.com)**
+**[Live Portfolio](https://ayussshhhh.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/theayushsinghania/)** · **[X](https://x.com/ayush___s)** · **[Email](mailto:ayushsinghania08@gmail.com)**
 
 ---
 

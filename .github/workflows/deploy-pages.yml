@@ -1,0 +1,43 @@
+name: Sync site to ayussshhhh.github.io
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Prepare deploy files
+        run: |
+          mkdir -p _deploy
+          cp -R index.html styles.css script.js favicon.ico .nojekyll LICENSE assets logos _deploy/
+
+      - name: Push to ayussshhhh.github.io
+        env:
+          DEPLOY_KEY: ${{ secrets.PAGES_DEPLOY_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H github.com >> ~/.ssh/known_hosts
+
+          git clone --depth=1 --branch=main git@github.com:ayussshhhh/ayussshhhh.github.io.git _target \
+            -c core.sshCommand="ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes"
+
+          find _target -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          cp -a _deploy/. _target/
+
+          cd _target
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No site changes to sync."
+            exit 0
+          fi
+          git commit -m "Sync site from ayussshhhh/ayussshhhh (${GITHUB_SHA::7})"
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes" git push origin main

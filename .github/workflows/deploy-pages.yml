@@ -15,6 +15,13 @@ jobs:
         run: |
           mkdir -p _deploy
           cp -R index.html styles.css script.js favicon.ico .nojekyll LICENSE assets logos _deploy/
+          cat <<'EOF' > _deploy/README.md
+          # ayussshhhh.github.io
+
+          This repository hosts the live build of my personal portfolio website: **https://ayussshhhh.github.io/**.
+
+          Source files are automatically synced from [`ayussshhhh/ayussshhhh`](https://github.com/ayussshhhh/ayussshhhh).
+          EOF
 
       - name: Push to ayussshhhh.github.io
         env:

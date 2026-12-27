@@ -17,6 +17,6 @@ Generalist operator in the Founder's Office at **[National Finance Olympiad](htt
 
 ### Operating at scale
 
-* **B2B Partnerships & Growth:** Built and scaled institutional, publishing, financial-institution, and CSR partnerships across India—expanding programmes from scratch to **200,000+ beneficiaries** with partners including Oxford University Press, Karur Vysya Bank, Mirae Asset Mutual Fund, Motilal Oswal, Nuvama Group, Nomura Holdings and many others.
+* **B2B Partnerships & Growth:** Built institutional, publishing, and financial-institution partnerships across India, and explored CSR as a new B2B vertical. Grew an initial **₹80L+** project into a **₹3.2Cr+** engagement, reaching **more than 200,000 beneficiaries** across partners including Oxford University Press, Karur Vysya Bank, Mirae Asset Mutual Fund, Motilal Oswal, and Nuvama Group.
 * **Product, Tech & Lifecycle:** Own PRDs, waitlist discovery, WebEngage retention journeys, and internal AI/automation workflows—prototyping tools myself whenever a workflow needs to move faster.
 * **Community & Direction:** Community Enabler at [The Ecosystem Community](https://the-ecosystem-community.com/) (20,000+ founders, investors & operators) and at [Founder's Office Club](https://foccommunity.com/), working toward operating inside the **VC/PE ecosystem**.
